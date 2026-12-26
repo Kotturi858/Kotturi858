@@ -8,7 +8,7 @@ I am a software engineer with experience in building full-stack applications, ba
 
 [![GitHub](https://img.shields.io/badge/GitHub-Kotturi858-181717?style=flat-square&logo=github)](https://github.com/Kotturi858)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white)](https://kotturi.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/bharath-kotturi/)
 
 ---
 
