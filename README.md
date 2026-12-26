@@ -1,59 +1,45 @@
 # Bharath Kotturi
 
-### Full Stack Engineer | Applied AI Engineer
+<p align="left">
+  <a href="https://kotturi.netlify.app">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Kotturi858">GitHub</a> &nbsp;·&nbsp;
+  <a href="YOUR_LINKEDIN_URL">LinkedIn</a>
+</p>
 
-Building scalable software systems and intelligent AI-powered applications.
+**Software Engineer building intelligent systems.**
 
-I am a software engineer with experience in building full-stack applications, backend services, and cloud-based solutions. Currently expanding my engineering focus into Generative AI, RAG architectures, and Agentic AI systems.
+I work across full-stack engineering and applied AI, with a focus on backend architecture, distributed applications, retrieval systems, and agentic workflows.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Kotturi858-181717?style=flat-square&logo=github)](https://github.com/Kotturi858)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white)](https://kotturi.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](YOUR_LINKEDIN_URL)
-
----
-
-## About Me
-
-- Software Engineer with experience in Java, Spring Boot, Angular, and microservices.
-- Experienced in building REST APIs, database-driven applications, and cloud deployments.
-- Exploring production-oriented AI engineering and LLM application development.
-- Interested in RAG systems, agent orchestration, MCP, and enterprise AI applications.
-- Focused on writing maintainable code and building systems that solve real-world problems.
-
-**Currently focused on:** Building reliable AI-powered applications with advanced retrieval, agentic workflows, and evaluation mechanisms.
+Currently exploring how to build AI applications that are not just functional, but reliable, measurable, and production-ready.
 
 ---
 
-## Current Engineering Focus
+## ENGINEERING OVERVIEW
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### AI Engineering
+### 01 / Software Engineering
 
-- Retrieval-Augmented Generation (RAG)
-- Hybrid Search & Reranking
-- Vector Databases
-- LLM Evaluation
-- Agentic AI & LangGraph
-- Model Context Protocol (MCP)
-- AI Observability
-- Human-in-the-Loop Workflows
+- Backend architecture
+- REST API development
+- Microservices
+- Full-stack applications
+- Cloud infrastructure
+- Database design
 
 </td>
 <td width="50%" valign="top">
 
-### Full Stack Engineering
+### 02 / Applied AI
 
-- Java & Spring Boot
-- Angular & TypeScript
-- Python & FastAPI
-- REST API Development
-- Microservices Architecture
-- PostgreSQL & Redis
-- AWS & Docker
-- CI/CD & Cloud Deployment
+- Retrieval-Augmented Generation
+- Hybrid search and reranking
+- LLM evaluation
+- Agent orchestration
+- Model Context Protocol
+- Human-in-the-loop systems
 
 </td>
 </tr>
@@ -61,157 +47,155 @@ I am a software engineer with experience in building full-stack applications, ba
 
 ---
 
-## Featured Projects
+## SELECTED ENGINEERING WORK
 
-A selection of engineering projects focused on practical implementation, system architecture, and problem-solving.
+Systems I've been building and experimenting with.
 
-### 01. AI Knowledge Assistant
+### 01. Enterprise Knowledge Intelligence
 
-**Enterprise Document Intelligence using RAG**
+**RAG | Information Retrieval | Document Intelligence**
 
-Building a knowledge assistant that retrieves relevant information from enterprise documents and generates context-aware responses.
+How can enterprise applications retrieve accurate information from thousands of documents while preserving context and relevance?
 
-**Key implementations:**
-- Document ingestion and parent-child chunking.
-- OpenAI embeddings with PostgreSQL and pgvector.
-- Hybrid retrieval combining semantic and keyword search.
+Building a document intelligence system with:
+
+- Document ingestion and hierarchical chunking.
+- OpenAI embeddings and PostgreSQL pgvector.
+- Hybrid retrieval using semantic search and BM25.
 - Reciprocal Rank Fusion and reranking.
-- Contextual compression and retrieval evaluation.
-- Metadata-based filtering and document management.
+- Contextual compression.
+- Retrieval evaluation using Recall@K, Precision@K, MRR and faithfulness.
+- Metadata filtering and document lifecycle management.
 
-`Python` `FastAPI` `OpenAI` `PostgreSQL` `pgvector` `RAG`
+`Python` `FastAPI` `OpenAI` `PostgreSQL` `pgvector`
 
-[Repository](YOUR_RAG_REPOSITORY_URL)
+[Source Code →](YOUR_RAG_REPOSITORY_URL)
 
 ---
 
-### 02. MCP Task Manager
+### 02. Enterprise Agent Orchestration
 
-**AI-powered task management through Model Context Protocol**
+**Agentic AI | LangGraph | Tool Calling**
 
-Exploring how AI applications interact with external tools and services through standardized MCP interfaces.
+How can an AI agent intelligently select tools, coordinate multiple operations, and handle sensitive actions requiring human approval?
 
-**Key implementations:**
-- MCP server and client integration.
+Implemented:
+
+- Intent classification and intelligent tool selection.
+- Multi-step LangGraph workflows.
+- Knowledge-base and asset-lookup tools.
+- Parallel execution and result aggregation.
+- Human-in-the-loop approval.
+- Persistent execution state and checkpointing.
+
+`Python` `LangGraph` `OpenAI` `PostgreSQL`
+
+[Source Code →](YOUR_AGENT_REPOSITORY_URL)
+
+---
+
+### 03. MCP Task Manager
+
+**Model Context Protocol | AI Tool Integration**
+
+Exploring standardized communication between AI applications and external tools.
+
+Implementation focus:
+
+- MCP client-server architecture.
 - Tool discovery and invocation.
-- Server communication and transport mechanisms.
+- STDIO and HTTP transport.
 - Structured tool execution.
-- MCP security considerations.
+- Server lifecycle and connection management.
+- Security boundaries and tool permissions.
 
-`Python` `MCP` `LLMs` `API Integration`
+`Python` `MCP` `APIs` `LLMs`
 
-[Repository](YOUR_MCP_REPOSITORY_URL)
-
----
-
-### 03. Enterprise Agentic AI System
-
-**Multi-tool AI agent with intelligent orchestration**
-
-An enterprise-oriented agent designed to understand user requests, select appropriate tools, retrieve knowledge, and coordinate multi-step workflows.
-
-**Key implementations:**
-- Intent classification and tool selection.
-- LangGraph-based orchestration.
-- Knowledge retrieval and asset lookup.
-- Parallel tool execution.
-- Human-in-the-Loop approval workflows.
-- Persistent checkpoints and state management.
-
-`Python` `LangGraph` `OpenAI` `RAG` `PostgreSQL`
-
-[Repository](YOUR_AGENT_REPOSITORY_URL)
+[Source Code →](YOUR_MCP_REPOSITORY_URL)
 
 ---
 
-### 04. AWS Task Manager
+### 04. Cloud-Hosted Task Manager
 
-**Full-stack application with cloud deployment**
+**Full Stack | AWS | Cloud Architecture**
 
-A full-stack application demonstrating cloud infrastructure, frontend/backend integration, and deployment practices.
+An end-to-end application exploring frontend/backend deployment and cloud infrastructure.
 
-**Key implementations:**
+Implementation focus:
+
 - Angular frontend and Spring Boot backend.
-- AWS EC2 application deployment.
-- Amazon S3 and CloudFront integration.
-- PostgreSQL database integration.
-- Security groups and infrastructure configuration.
+- AWS EC2 deployment.
+- S3 and CloudFront integration.
+- PostgreSQL database.
+- Security groups and cloud connectivity.
+- Frontend/backend integration.
 
-`Angular` `Spring Boot` `AWS` `PostgreSQL` `Docker`
+`Angular` `Spring Boot` `AWS` `PostgreSQL`
 
-[Repository](YOUR_AWS_PROJECT_REPOSITORY_URL)
-
----
-
-### 05. Full Stack Web Applications
-
-**End-to-end application development**
-
-Building practical web applications with modern frontend frameworks and backend technologies.
-
-**Areas of implementation:**
-- Angular-based frontend development.
-- REST API integration.
-- Spring Boot backend services.
-- Database integration.
-- Responsive UI development.
-
-`Angular` `TypeScript` `Java` `Spring Boot`
-
-[Quizzie UI](https://github.com/Kotturi858/Quizzie-ui) · [Quizzie Service](https://github.com/Kotturi858/Quizzie-service)
+[Source Code →](YOUR_AWS_REPOSITORY_URL)
 
 ---
 
-## Technology Stack
+### 05. Quizzie
 
-### Languages
+**Full-Stack Application Development**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+A full-stack quiz application with a separate frontend and backend.
 
-### Backend & Frameworks
+`Angular` `TypeScript` `Java`
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-### AI & Generative AI
-
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge)
-![PostgreSQL](https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### Databases
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-### Cloud & DevOps
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+[Frontend →](https://github.com/Kotturi858/Quizzie-ui) &nbsp;·&nbsp; [Backend →](https://github.com/Kotturi858/Quizzie-service)
 
 ---
 
-## GitHub Analytics
+## TECHNOLOGY ECOSYSTEM
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**LANGUAGES**
+
+<img src="https://skillicons.dev/icons?i=java,python,typescript,javascript&theme=dark" />
+
+**BACKEND & FRAMEWORKS**
+
+<img src="https://skillicons.dev/icons?i=spring,fastapi,nodejs,angular&theme=dark" />
+
+**DATABASES**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,oracle&theme=dark" />
+
+</td>
+<td width="50%" valign="top">
+
+**AI & LLM ENGINEERING**
+
+- OpenAI API
+- LangChain
+- LangGraph
+- RAG
+- MCP
+- Embeddings
+- Vector Search
+- LLM Evaluation
+
+**CLOUD & DEVOPS**
+
+<img src="https://skillicons.dev/icons?i=aws,docker,git,github,jenkins&theme=dark" />
+
+</td>
+</tr>
+</table>
+
+---
+
+## GITHUB ANALYTICS
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Kotturi858&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kotturi858&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Kotturi858&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kotturi858&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 </p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Kotturi858&theme=tokyonight&hide_border=true" />
-</p>
-
-### Contribution Activity
 
 <p align="center">
   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kotturi858&theme=tokyo-night&hide_border=true&area=true" />
@@ -219,19 +203,21 @@ Building practical web applications with modern frontend frameworks and backend 
 
 ---
 
-## Currently Exploring
+## CURRENT ENGINEERING INTERESTS
 
-- Advanced RAG architectures and retrieval optimization.
-- Multi-agent systems and agent orchestration.
-- LLM evaluation, tracing, and observability.
-- Production deployment patterns for AI applications.
-- Scalable enterprise AI architectures.
+| Area | Exploring |
+|---|---|
+| Retrieval | Advanced RAG, hybrid retrieval, reranking |
+| Agents | Multi-agent orchestration, state management |
+| Protocols | MCP, tool security, integrations |
+| Evaluation | Retrieval quality, faithfulness, observability |
+| Infrastructure | Scalable AI services and deployment |
 
 ---
 
-## Let's Connect
+## CONNECT
 
-Interested in collaborating on full-stack engineering, AI applications, and open-source projects.
+Interested in engineering discussions, AI application development, and collaborative projects.
 
 <p align="left">
   <a href="https://github.com/Kotturi858">
@@ -245,8 +231,6 @@ Interested in collaborating on full-stack engineering, AI applications, and open
   </a>
 </p>
 
----
-
 <p align="center">
-  <i>Building, learning, and engineering better systems — one project at a time.</i>
+  <sub>Engineering systems. Exploring intelligence. Building with purpose.</sub>
 </p>
