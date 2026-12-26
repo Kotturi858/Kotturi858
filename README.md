@@ -211,12 +211,6 @@ Building practical web applications with modern frontend frameworks and backend 
   <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Kotturi858&theme=tokyonight&hide_border=true" />
 </p>
 
-### Contribution Activity
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kotturi858&theme=tokyo-night&hide_border=true&area=true" />
-</p>
-
 ---
 
 ## Currently Exploring
